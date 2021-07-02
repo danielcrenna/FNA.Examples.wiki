@@ -1,3 +1,5 @@
 [Hello, World](https://github.com/danielcrenna/FNA.Examples/blob/main/HelloWorld/README.md): Create a simple "blue screen" game
 
-[Draw A Cube](https://github.com/danielcrenna/FNA.Examples/blob/main/DrawACube/README.md): Draw a rotatable cube
+[Draw A Cube](https://github.com/danielcrenna/FNA.Examples/blob/main/DrawACube/README.md): Draw a rotatable, color cube
+
+[Draw A Textured Cube](https://github.com/danielcrenna/FNA.Examples/blob/main/DrawATexturedCube/README.md): Draw a rotatable, textured cube
